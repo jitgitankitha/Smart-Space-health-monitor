@@ -1,0 +1,13 @@
+{
+  "name": "smart-space-suit-health-monitor-backend",
+  "version": "1.0.0",
+  "description": "Minimal REST API backend for the Smart Space Suit Health Monitor ESP32 project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
